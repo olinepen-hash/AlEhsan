@@ -1,0 +1,27 @@
+# مجلدات البناء المؤقتة والإصدارات المحلية
+build/
+dist/
+releases/
+*.spec
+
+# النسخ الاحتياطية وملفات البيانات المحلية
+backups/
+hospital_tkinter_data.json
+*.db
+*.sqlite
+*.sqlite3
+
+# ملفات بايثون المؤقتة والبيئات الافتراضية
+__pycache__/
+*.py[cod]
+*$py.class
+*.egg-info/
+.venv/
+venv/
+env/
+
+# ملفات نظام التشغيل والمحررات
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
